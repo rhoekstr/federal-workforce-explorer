@@ -294,6 +294,20 @@
     "sha256": "f20282645d73a5ad7b2f87d255377e70f34f8c1c32386bb9a85e62f99cfb543a",
     "source_file": "accessions_202609_1.parquet",
     "version": 1
+   },
+   "202610": {
+    "file": "fact_accessions_202610.parquet",
+    "incomplete_note": null,
+    "n": 19398,
+    "parquet_bytes": 148904,
+    "publish_date": "2026-12-02T17:02:07.657Z",
+    "release_sha256": "034f4b0d3ff42a680d7440a5fe4086f0384c2692dc3105d45744cde903dcd3d5",
+    "release_url": "https://github.com/rhoekstr/federal-workforce-explorer/releases/download/data-202610/fact_accessions_202610.parquet",
+    "rows_fact": 16732,
+    "rows_source": 19398,
+    "sha256": "034f4b0d3ff42a680d7440a5fe4086f0384c2692dc3105d45744cde903dcd3d5",
+    "source_file": "accessions_202610_1.parquet",
+    "version": 1
    }
   },
   "employment": {
@@ -589,6 +603,20 @@
     "rows_source": 2017021,
     "sha256": "4a7797428b7ac4e477620cba075a242979dbd299c0af5e237fd3d58e5717e52b",
     "source_file": "employment_202609_1.parquet",
+    "version": 1
+   },
+   "202610": {
+    "file": "fact_employment_202610.parquet",
+    "incomplete_note": null,
+    "n": 2020602,
+    "parquet_bytes": 8688095,
+    "publish_date": "2026-12-02T17:01:37.613Z",
+    "release_sha256": "cfcea99c8eb7bbd2b48fb6341ea2264090ab8a189c12666624d20c93f9a141ea",
+    "release_url": "https://github.com/rhoekstr/federal-workforce-explorer/releases/download/data-202610/fact_employment_202610.parquet",
+    "rows_fact": 1433689,
+    "rows_source": 2020602,
+    "sha256": "cfcea99c8eb7bbd2b48fb6341ea2264090ab8a189c12666624d20c93f9a141ea",
+    "source_file": "employment_202610_1.parquet",
     "version": 1
    }
   },
@@ -886,21 +914,35 @@
     "sha256": "62f6e301d38cbf8640837df4d70b6f2b49e100a63defa04feea5444b1f0bfad0",
     "source_file": "separations_202609_1.parquet",
     "version": 1
+   },
+   "202610": {
+    "file": "fact_separations_202610.parquet",
+    "incomplete_note": null,
+    "n": 18830,
+    "parquet_bytes": 183485,
+    "publish_date": "2026-12-02T17:02:07.665Z",
+    "release_sha256": "620fae78267f12e8683c518da66b97e47cb35d99ffd5b3dc0c2313b7da63a640",
+    "release_url": "https://github.com/rhoekstr/federal-workforce-explorer/releases/download/data-202610/fact_separations_202610.parquet",
+    "rows_fact": 17692,
+    "rows_source": 18830,
+    "sha256": "620fae78267f12e8683c518da66b97e47cb35d99ffd5b3dc0c2313b7da63a640",
+    "source_file": "separations_202610_1.parquet",
+    "version": 1
    }
   }
  },
- "generated": "2026-11-05T18:30:39Z",
+ "generated": "2026-12-05T18:13:55Z",
  "measures": {
-  "extract_files": 788,
-  "extracts": 7685628,
+  "extract_files": 791,
+  "extracts": 7720896,
   "extracts_url": "https://github.com/rhoekstr/federal-workforce-explorer/releases/download/measures/extracts.tar.gz",
   "first_period": "2003-10-01",
-  "last_period": "2026-11-01",
+  "last_period": "2026-12-01",
   "measures": 96,
-  "nodes": 984,
-  "parquet_bytes": 33020157,
+  "nodes": 985,
+  "parquet_bytes": 33306530,
   "release_url": "https://github.com/rhoekstr/federal-workforce-explorer/releases/download/measures/measures.parquet",
-  "rows": 12330054
+  "rows": 12384114
  },
  "money": {
   "fileb_periods": [

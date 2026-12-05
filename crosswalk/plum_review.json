@@ -70,14 +70,6 @@
    "positions": 4
   },
   {
-   "agency_name": "EXECUTIVE OFFICE OF THE PRESIDENT - U.S. DOGE SERVICE",
-   "positions": 4
-  },
-  {
-   "agency_name": "DEPARTMENT OF LABOR OFFICE OF INSPECTOR GENERAL",
-   "positions": 4
-  },
-  {
    "agency_name": "PRIVACY AND CIVIL LIBERTIES AND OVERSIGHT BOARD",
    "positions": 4
   },
@@ -86,12 +78,12 @@
    "positions": 4
   },
   {
-   "agency_name": "COURT SERVICES AND OFFENDER SUPERVISION AGENCY FOR THE DISTRICT OF COLUMBIA",
-   "positions": 3
+   "agency_name": "EXECUTIVE OFFICE OF THE PRESIDENT - U.S. DOGE SERVICE",
+   "positions": 4
   },
   {
-   "agency_name": "U.S. ABILITYONE COMMISSION",
-   "positions": 3
+   "agency_name": "DEPARTMENT OF LABOR OFFICE OF INSPECTOR GENERAL",
+   "positions": 4
   },
   {
    "agency_name": "DEPARTMENT OF THE TREASURY OFFICE OF THE SPECIAL INSPECTOR GENERAL FOR PANDEMIC RECOVERY",
@@ -103,6 +95,14 @@
   },
   {
    "agency_name": "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT OFFICE OF THE INSPECTOR GENERAL",
+   "positions": 3
+  },
+  {
+   "agency_name": "COURT SERVICES AND OFFENDER SUPERVISION AGENCY FOR THE DISTRICT OF COLUMBIA",
+   "positions": 3
+  },
+  {
+   "agency_name": "U.S. ABILITYONE COMMISSION",
    "positions": 3
   },
   {
@@ -122,6 +122,10 @@
    "positions": 3
   },
   {
+   "agency_name": "INTELLECTUAL PROPERTY ENFORCEMENT COORDINATOR",
+   "positions": 2
+  },
+  {
    "agency_name": "FEDERAL COMMUNICATIONS COMMISSION OFFICE OF THE INSPECTOR GENERAL",
    "positions": 2
   },
@@ -131,10 +135,6 @@
   },
   {
    "agency_name": "GOVERNMENT ACCOUNTABILITY OFFICE",
-   "positions": 2
-  },
-  {
-   "agency_name": "INTELLECTUAL PROPERTY ENFORCEMENT COORDINATOR",
    "positions": 2
   },
   {
@@ -152,26 +152,6 @@
   {
    "agency_name": "INTERNATIONAL BOUNDARY AND WATER COMMISSION",
    "positions": 2
-  },
-  {
-   "agency_name": "ARCHITECT OF THE CAPITOL",
-   "positions": 1
-  },
-  {
-   "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES OFFICE OF THE INSPECTOR GENERAL",
-   "positions": 1
-  },
-  {
-   "agency_name": "DEPARTMENT OF HOMELAND SECURITY OFFICE OF THE INSPECTOR GENERAL",
-   "positions": 1
-  },
-  {
-   "agency_name": "DEPARTMENT OF TRANSPORTATION OFFICE OF THE INSPECTOR GENERAL",
-   "positions": 1
-  },
-  {
-   "agency_name": "DEPARTMENT OF JUSTICE OFFICE OF THE INSPECTOR GENERAL",
-   "positions": 1
   },
   {
    "agency_name": "GENERAL SERVICES ADMINISTRATION OFFICE OF THE INSPECTOR GENERAL",
@@ -198,39 +178,23 @@
    "positions": 1
   },
   {
-   "agency_name": "INTERAGENCY COUNCIL ON THE HOMELESS",
+   "agency_name": "ARCHITECT OF THE CAPITOL",
    "positions": 1
   },
   {
-   "agency_name": "EXPORT-IMPORT BANK OFFICE OF THE INSPECTOR GENERAL",
+   "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES OFFICE OF THE INSPECTOR GENERAL",
    "positions": 1
   },
   {
-   "agency_name": "NATIONAL ENDOWMENT FOR THE HUMANITIES OFFICE OF THE INSPECTOR GENERAL",
+   "agency_name": "DEPARTMENT OF HOMELAND SECURITY OFFICE OF THE INSPECTOR GENERAL",
    "positions": 1
   },
   {
-   "agency_name": "NUCLEAR REGULATORY COMMISSION OFFICE OF THE INSPECTOR GENERAL",
+   "agency_name": "DEPARTMENT OF TRANSPORTATION OFFICE OF THE INSPECTOR GENERAL",
    "positions": 1
   },
   {
-   "agency_name": "ENVIRONMENTAL PROTECTION AGENCY OFFICE OF THE INSPECTOR GENERAL",
-   "positions": 1
-  },
-  {
-   "agency_name": "RAILROAD RETIREMENT BOARD OFFICE OF THE INSPECTOR GENERAL",
-   "positions": 1
-  },
-  {
-   "agency_name": "COUNCIL OF INSPECTORS GENERAL ON INTEGRITY AND EFFICIENCY",
-   "positions": 1
-  },
-  {
-   "agency_name": "SMALL BUSINESS ADMINISTRATION OFFICE OF THE INSPECTOR GENERAL",
-   "positions": 1
-  },
-  {
-   "agency_name": "TENNESSEE VALLEY AUTHORITY OFFICE OF THE INSPECTOR GENERAL",
+   "agency_name": "DEPARTMENT OF JUSTICE OFFICE OF THE INSPECTOR GENERAL",
    "positions": 1
   },
   {
@@ -271,6 +235,42 @@
   },
   {
    "agency_name": "DEPARTMENT OF THE TREASURY TAX ADMINISTRATION OFFICE OF THE INSPECTOR GENERAL",
+   "positions": 1
+  },
+  {
+   "agency_name": "INTERAGENCY COUNCIL ON THE HOMELESS",
+   "positions": 1
+  },
+  {
+   "agency_name": "EXPORT-IMPORT BANK OFFICE OF THE INSPECTOR GENERAL",
+   "positions": 1
+  },
+  {
+   "agency_name": "NATIONAL ENDOWMENT FOR THE HUMANITIES OFFICE OF THE INSPECTOR GENERAL",
+   "positions": 1
+  },
+  {
+   "agency_name": "NUCLEAR REGULATORY COMMISSION OFFICE OF THE INSPECTOR GENERAL",
+   "positions": 1
+  },
+  {
+   "agency_name": "ENVIRONMENTAL PROTECTION AGENCY OFFICE OF THE INSPECTOR GENERAL",
+   "positions": 1
+  },
+  {
+   "agency_name": "RAILROAD RETIREMENT BOARD OFFICE OF THE INSPECTOR GENERAL",
+   "positions": 1
+  },
+  {
+   "agency_name": "COUNCIL OF INSPECTORS GENERAL ON INTEGRITY AND EFFICIENCY",
+   "positions": 1
+  },
+  {
+   "agency_name": "SMALL BUSINESS ADMINISTRATION OFFICE OF THE INSPECTOR GENERAL",
+   "positions": 1
+  },
+  {
+   "agency_name": "TENNESSEE VALLEY AUTHORITY OFFICE OF THE INSPECTOR GENERAL",
    "positions": 1
   }
  ],
@@ -336,15 +336,15 @@
    "positions": 42
   },
   {
-   "agency": "DJ",
-   "agency_name": "DEPARTMENT OF JUSTICE",
-   "org_name": "FEDERAL BUREAU OF PRISONS",
-   "positions": 42
-  },
-  {
    "agency": "DD",
    "agency_name": "OFFICE OF THE SECRETARY OF WAR",
    "org_name": "OFFICE OF THE SECRETARY OF WAR",
+   "positions": 42
+  },
+  {
+   "agency": "DJ",
+   "agency_name": "DEPARTMENT OF JUSTICE",
+   "org_name": "FEDERAL BUREAU OF PRISONS",
    "positions": 42
   },
   {
@@ -360,15 +360,15 @@
    "positions": 40
   },
   {
-   "agency": "ED",
-   "agency_name": "DEPARTMENT OF EDUCATION",
-   "org_name": "OFFICE OF THE SECRETARY",
-   "positions": 38
-  },
-  {
    "agency": "DD",
    "agency_name": "OFFICE OF THE SECRETARY OF WAR",
    "org_name": "OFFICE OF THE UNDER SECRETARY OF WAR (RESEARCH AND ENGINEERING)",
+   "positions": 38
+  },
+  {
+   "agency": "ED",
+   "agency_name": "DEPARTMENT OF EDUCATION",
+   "org_name": "OFFICE OF THE SECRETARY",
    "positions": 38
   },
   {
@@ -384,12 +384,6 @@
    "positions": 37
   },
   {
-   "agency": "VA",
-   "agency_name": "DEPARTMENT OF VETERANS AFFAIRS",
-   "org_name": "REGIONAL OFFICE DIRECTORS",
-   "positions": 36
-  },
-  {
    "agency": "TR",
    "agency_name": "DEPARTMENT OF THE TREASURY",
    "org_name": "ASSISTANT SECRETARY FOR MANAGEMENT",
@@ -399,6 +393,12 @@
    "agency": "ST",
    "agency_name": "DEPARTMENT OF STATE",
    "org_name": "OFFICE OF THE LEGAL ADVISER",
+   "positions": 36
+  },
+  {
+   "agency": "VA",
+   "agency_name": "DEPARTMENT OF VETERANS AFFAIRS",
+   "org_name": "REGIONAL OFFICE DIRECTORS",
    "positions": 36
   },
   {
@@ -426,15 +426,15 @@
    "positions": 29
   },
   {
-   "agency": "HE",
-   "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR PUBLIC AFFAIRS",
-   "positions": 29
-  },
-  {
    "agency": "TR",
    "agency_name": "DEPARTMENT OF THE TREASURY",
    "org_name": "GENERAL COUNSEL",
+   "positions": 29
+  },
+  {
+   "agency": "HE",
+   "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR PUBLIC AFFAIRS",
    "positions": 29
   },
   {
@@ -462,15 +462,15 @@
    "positions": 27
   },
   {
-   "agency": "DJ",
-   "agency_name": "DEPARTMENT OF JUSTICE",
-   "org_name": "ENERGY AND NATURAL RESOURCES DIVISION",
-   "positions": 26
-  },
-  {
    "agency": "NL",
    "agency_name": "NATIONAL LABOR RELATIONS BOARD",
    "org_name": "REGIONAL OFFICES",
+   "positions": 26
+  },
+  {
+   "agency": "DJ",
+   "agency_name": "DEPARTMENT OF JUSTICE",
+   "org_name": "ENERGY AND NATURAL RESOURCES DIVISION",
    "positions": 26
   },
   {
@@ -478,6 +478,12 @@
    "agency_name": "DEPARTMENT OF HOMELAND SECURITY",
    "org_name": "OFFICE OF THE GENERAL COUNSEL",
    "positions": 24
+  },
+  {
+   "agency": "DJ",
+   "agency_name": "DEPARTMENT OF JUSTICE",
+   "org_name": "OFFICE OF THE DEPUTY ATTORNEY GENERAL",
+   "positions": 23
   },
   {
    "agency": "HE",
@@ -494,7 +500,13 @@
   {
    "agency": "DJ",
    "agency_name": "DEPARTMENT OF JUSTICE",
-   "org_name": "OFFICE OF THE DEPUTY ATTORNEY GENERAL",
+   "org_name": "JUSTICE MANAGEMENT DIVISION",
+   "positions": 23
+  },
+  {
+   "agency": "DD",
+   "agency_name": "OFFICE OF THE SECRETARY OF WAR",
+   "org_name": "OFFICE OF THE DIRECTOR OF COST ASSESSMENT AND PROGRAM EVALUATION",
    "positions": 23
   },
   {
@@ -504,16 +516,10 @@
    "positions": 23
   },
   {
-   "agency": "DJ",
-   "agency_name": "DEPARTMENT OF JUSTICE",
-   "org_name": "JUSTICE MANAGEMENT DIVISION",
-   "positions": 23
-  },
-  {
-   "agency": "DD",
-   "agency_name": "OFFICE OF THE SECRETARY OF WAR",
-   "org_name": "OFFICE OF THE DIRECTOR OF COST ASSESSMENT AND PROGRAM EVALUATION",
-   "positions": 23
+   "agency": "SB",
+   "agency_name": "SMALL BUSINESS ADMINISTRATION",
+   "org_name": "OFFICE OF THE ADMINISTRATOR",
+   "positions": 21
   },
   {
    "agency": "DL",
@@ -525,12 +531,6 @@
    "agency": "DN",
    "agency_name": "DEPARTMENT OF ENERGY",
    "org_name": "OFFICE OF THE GENERAL COUNSEL",
-   "positions": 21
-  },
-  {
-   "agency": "SB",
-   "agency_name": "SMALL BUSINESS ADMINISTRATION",
-   "org_name": "OFFICE OF THE ADMINISTRATOR",
    "positions": 21
   },
   {
@@ -548,12 +548,6 @@
   {
    "agency": "DJ",
    "agency_name": "DEPARTMENT OF JUSTICE",
-   "org_name": "NATIONAL SECURITY DIVISION",
-   "positions": 20
-  },
-  {
-   "agency": "DJ",
-   "agency_name": "DEPARTMENT OF JUSTICE",
    "org_name": "OFFICE OF JUSTICE PROGRAMS",
    "positions": 20
   },
@@ -561,6 +555,12 @@
    "agency": "TD",
    "agency_name": "DEPARTMENT OF TRANSPORTATION",
    "org_name": "IMMEDIATE OFFICE OF THE ADMINISTRATOR",
+   "positions": 20
+  },
+  {
+   "agency": "DJ",
+   "agency_name": "DEPARTMENT OF JUSTICE",
+   "org_name": "NATIONAL SECURITY DIVISION",
    "positions": 20
   },
   {
@@ -576,6 +576,12 @@
    "positions": 19
   },
   {
+   "agency": "ST",
+   "agency_name": "DEPARTMENT OF STATE",
+   "org_name": "OFFICE OF THE SECRETARY",
+   "positions": 18
+  },
+  {
    "agency": "HE",
    "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
    "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR LEGISLATION",
@@ -588,9 +594,15 @@
    "positions": 18
   },
   {
-   "agency": "ST",
-   "agency_name": "DEPARTMENT OF STATE",
-   "org_name": "OFFICE OF THE SECRETARY",
+   "agency": "NL",
+   "agency_name": "NATIONAL LABOR RELATIONS BOARD",
+   "org_name": "OFFICE OF THE BOARD MEMBERS",
+   "positions": 18
+  },
+  {
+   "agency": "NV",
+   "agency_name": "DEPARTMENT OF THE NAVY",
+   "org_name": "OFFICE OF THE SECRETARY OF THE NAVY",
    "positions": 18
   },
   {
@@ -603,18 +615,6 @@
    "agency": "TN",
    "agency_name": "EXECUTIVE OFFICE OF THE PRESIDENT - OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE",
    "org_name": "OFFICE OF THE UNITED STATES TRADE REPRESENTATIVE",
-   "positions": 18
-  },
-  {
-   "agency": "NL",
-   "agency_name": "NATIONAL LABOR RELATIONS BOARD",
-   "org_name": "OFFICE OF THE BOARD MEMBERS",
-   "positions": 18
-  },
-  {
-   "agency": "NV",
-   "agency_name": "DEPARTMENT OF THE NAVY",
-   "org_name": "OFFICE OF THE SECRETARY OF THE NAVY",
    "positions": 18
   },
   {
@@ -654,30 +654,6 @@
    "positions": 17
   },
   {
-   "agency": "TR",
-   "agency_name": "DEPARTMENT OF THE TREASURY",
-   "org_name": "UNDER SECRETARY FOR DOMESTIC FINANCE",
-   "positions": 16
-  },
-  {
-   "agency": "TR",
-   "agency_name": "DEPARTMENT OF THE TREASURY",
-   "org_name": "ASSISTANT SECRETARY (TAX POLICY)",
-   "positions": 16
-  },
-  {
-   "agency": "FT",
-   "agency_name": "FEDERAL TRADE COMMISSION",
-   "org_name": "BUREAU OF CONSUMER PROTECTION",
-   "positions": 16
-  },
-  {
-   "agency": "HE",
-   "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR PLANNING AND EVALUATION",
-   "positions": 16
-  },
-  {
    "agency": "DD",
    "agency_name": "OFFICE OF THE SECRETARY OF WAR",
    "org_name": "OFFICE OF THE ASSISTANT TO THE SECRETARY OF WAR (PUBLIC AFFAIRS)",
@@ -714,15 +690,27 @@
    "positions": 16
   },
   {
-   "agency": "HE",
-   "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR FINANCIAL RESOURCES",
+   "agency": "TR",
+   "agency_name": "DEPARTMENT OF THE TREASURY",
+   "org_name": "UNDER SECRETARY FOR DOMESTIC FINANCE",
    "positions": 16
   },
   {
-   "agency": "NN",
-   "agency_name": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-   "org_name": "OFFICE OF THE ADMINISTRATOR",
+   "agency": "TR",
+   "agency_name": "DEPARTMENT OF THE TREASURY",
+   "org_name": "ASSISTANT SECRETARY (TAX POLICY)",
+   "positions": 16
+  },
+  {
+   "agency": "FT",
+   "agency_name": "FEDERAL TRADE COMMISSION",
+   "org_name": "BUREAU OF CONSUMER PROTECTION",
+   "positions": 16
+  },
+  {
+   "agency": "HE",
+   "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR PLANNING AND EVALUATION",
    "positions": 16
   },
   {
@@ -750,16 +738,16 @@
    "positions": 16
   },
   {
-   "agency": "ST",
-   "agency_name": "DEPARTMENT OF STATE",
-   "org_name": "BUREAU OF CONSULAR AFFAIRS",
-   "positions": 15
+   "agency": "HE",
+   "agency_name": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR FINANCIAL RESOURCES",
+   "positions": 16
   },
   {
-   "agency": "GS",
-   "agency_name": "GENERAL SERVICES ADMINISTRATION",
+   "agency": "NN",
+   "agency_name": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
    "org_name": "OFFICE OF THE ADMINISTRATOR",
-   "positions": 15
+   "positions": 16
   },
   {
    "agency": "DJ",
@@ -786,9 +774,15 @@
    "positions": 15
   },
   {
-   "agency": "CC",
-   "agency_name": "U.S. COMMISSION ON CIVIL RIGHTS",
-   "org_name": "COMMISSIONERS",
+   "agency": "ST",
+   "agency_name": "DEPARTMENT OF STATE",
+   "org_name": "BUREAU OF CONSULAR AFFAIRS",
+   "positions": 15
+  },
+  {
+   "agency": "GS",
+   "agency_name": "GENERAL SERVICES ADMINISTRATION",
+   "org_name": "OFFICE OF THE ADMINISTRATOR",
    "positions": 15
   },
   {
@@ -810,6 +804,18 @@
    "positions": 15
   },
   {
+   "agency": "CC",
+   "agency_name": "U.S. COMMISSION ON CIVIL RIGHTS",
+   "org_name": "COMMISSIONERS",
+   "positions": 15
+  },
+  {
+   "agency": "DN",
+   "agency_name": "DEPARTMENT OF ENERGY",
+   "org_name": "ASSISTANT SECRETARY FOR ENVIRONMENTAL MANAGEMENT",
+   "positions": 14
+  },
+  {
    "agency": "ST",
    "agency_name": "DEPARTMENT OF STATE",
    "org_name": "BUREAU OF GLOBAL PUBLIC AFFAIRS",
@@ -828,9 +834,9 @@
    "positions": 14
   },
   {
-   "agency": "DN",
-   "agency_name": "DEPARTMENT OF ENERGY",
-   "org_name": "ASSISTANT SECRETARY FOR ENVIRONMENTAL MANAGEMENT",
+   "agency": "TR",
+   "agency_name": "DEPARTMENT OF THE TREASURY",
+   "org_name": "ASSISTANT SECRETARY FOR INTERNATIONAL FINANCE",
    "positions": 14
   },
   {
@@ -852,10 +858,40 @@
    "positions": 14
   },
   {
+   "agency": "DD",
+   "agency_name": "OFFICE OF THE SECRETARY OF WAR",
+   "org_name": "OFFICE OF THE GENERAL COUNSEL",
+   "positions": 13
+  },
+  {
    "agency": "TR",
    "agency_name": "DEPARTMENT OF THE TREASURY",
-   "org_name": "ASSISTANT SECRETARY FOR INTERNATIONAL FINANCE",
-   "positions": 14
+   "org_name": "UNDER SECRETARY FOR TERRORISM AND FINANCIAL INTELLIGENCE",
+   "positions": 13
+  },
+  {
+   "agency": "AG",
+   "agency_name": "DEPARTMENT OF AGRICULTURE",
+   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR CONGRESSIONAL RELATIONS",
+   "positions": 13
+  },
+  {
+   "agency": "FT",
+   "agency_name": "FEDERAL TRADE COMMISSION",
+   "org_name": "OFFICE OF THE CHAIR",
+   "positions": 13
+  },
+  {
+   "agency": "BT",
+   "agency_name": "U.S. ACCESS BOARD (ARCHITECTURAL AND TRANSPORTATION BARRIERS COMPLIANCE BOARD)",
+   "org_name": "Public Board",
+   "positions": 13
+  },
+  {
+   "agency": "NU",
+   "agency_name": "NUCLEAR REGULATORY COMMISSION",
+   "org_name": "OFFICE OF THE CHAIRMAN",
+   "positions": 13
   },
   {
    "agency": "ST",
@@ -900,39 +936,9 @@
    "positions": 13
   },
   {
-   "agency": "DD",
-   "agency_name": "OFFICE OF THE SECRETARY OF WAR",
-   "org_name": "OFFICE OF THE GENERAL COUNSEL",
-   "positions": 13
-  },
-  {
-   "agency": "TR",
-   "agency_name": "DEPARTMENT OF THE TREASURY",
-   "org_name": "UNDER SECRETARY FOR TERRORISM AND FINANCIAL INTELLIGENCE",
-   "positions": 13
-  },
-  {
-   "agency": "AG",
-   "agency_name": "DEPARTMENT OF AGRICULTURE",
-   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR CONGRESSIONAL RELATIONS",
-   "positions": 13
-  },
-  {
    "agency": "FT",
    "agency_name": "FEDERAL TRADE COMMISSION",
-   "org_name": "OFFICE OF THE CHAIR",
-   "positions": 13
-  },
-  {
-   "agency": "BT",
-   "agency_name": "U.S. ACCESS BOARD (ARCHITECTURAL AND TRANSPORTATION BARRIERS COMPLIANCE BOARD)",
-   "org_name": "Public Board",
-   "positions": 13
-  },
-  {
-   "agency": "NU",
-   "agency_name": "NUCLEAR REGULATORY COMMISSION",
-   "org_name": "OFFICE OF THE CHAIRMAN",
+   "org_name": "BUREAU OF COMPETITION",
    "positions": 13
   },
   {
@@ -960,10 +966,10 @@
    "positions": 13
   },
   {
-   "agency": "FT",
-   "agency_name": "FEDERAL TRADE COMMISSION",
-   "org_name": "BUREAU OF COMPETITION",
-   "positions": 13
+   "agency": "ED",
+   "agency_name": "DEPARTMENT OF EDUCATION",
+   "org_name": "OFFICE OF FINANCIAL OPERATIONS",
+   "positions": 12
   },
   {
    "agency": "EC",
@@ -978,21 +984,15 @@
    "positions": 12
   },
   {
-   "agency": "ED",
-   "agency_name": "DEPARTMENT OF EDUCATION",
-   "org_name": "OFFICE OF FINANCIAL OPERATIONS",
+   "agency": "NU",
+   "agency_name": "NUCLEAR REGULATORY COMMISSION",
+   "org_name": "ATOMIC SAFETY AND LICENSING BOARD PANEL",
    "positions": 12
   },
   {
-   "agency": "VA",
-   "agency_name": "DEPARTMENT OF VETERANS AFFAIRS",
-   "org_name": "OFFICE OF THE ASSISTANT SECRETARY FOR CONGRESSIONAL AND LEGISLATIVE AFFAIRS",
-   "positions": 12
-  },
-  {
-   "agency": "HU",
-   "agency_name": "DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT",
-   "org_name": "OFFICE OF THE CHIEF INFORMATION OFFICER",
+   "agency": "MI",
+   "agency_name": "MILLENNIUM CHALLENGE CORPORATION",
+   "org_name": "OFFICE OF THE CHIEF EXECUTIVE OFFICER",
    "positions": 12
   }
  ],
